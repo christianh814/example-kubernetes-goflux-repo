@@ -68,7 +68,7 @@ cluster-XXXX/ # 1
 
 # Testing
 
-To see this in action, first get yourself a cluster (using [kind](kind.sigs.k8s.io/) as an example)
+To see this in action, first get yourself a cluster (using [kind](https://kind.sigs.k8s.io/) as an example)
 
 ```shell
 kind create cluster
